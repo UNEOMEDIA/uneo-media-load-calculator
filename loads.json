@@ -1,0 +1,182 @@
+{
+  "capacityWh": 3980,
+  "voltages": [
+    120,
+    240
+  ],
+  "logo": "https://uneomedia.com/wp-content/uploads/2026/06/logo-stretch-tag-2018-simpliphi-power-rgb-1200-675.webp",
+  "groups": [
+    {
+      "name": "General Home Appliances",
+      "rows": [
+        {
+          "name": "TV (40\" Plasma Flatscreen)",
+          "watts": 60,
+          "quantity": 0,
+          "hours": 4
+        },
+        {
+          "name": "TV (60\" LED Flatscreen)",
+          "watts": 75,
+          "quantity": 0,
+          "hours": 4
+        },
+        {
+          "name": "TV (20\" LED Flatscreen)",
+          "watts": 25,
+          "quantity": 0,
+          "hours": 4
+        },
+        {
+          "name": "LED Light",
+          "watts": 15,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "60 Watt Incandescent Light Bulb",
+          "watts": 60,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "100 Watt Incandescent Light Bulb",
+          "watts": 100,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "Air Conditioning (Window Unit)",
+          "watts": 1500,
+          "quantity": 0,
+          "hours": 4
+        },
+        {
+          "name": "Air Conditioning (Central AC)",
+          "watts": 5000,
+          "quantity": 0,
+          "hours": 4
+        },
+        {
+          "name": "Clothes Dryer (Electric)",
+          "watts": 3400,
+          "quantity": 0,
+          "hours": 1
+        },
+        {
+          "name": "Clothes Washing Machine",
+          "watts": 500,
+          "quantity": 0,
+          "hours": 1
+        },
+        {
+          "name": "Ceiling Fan (48\")",
+          "watts": 75,
+          "quantity": 0,
+          "hours": 16
+        }
+      ]
+    },
+    {
+      "name": "Office",
+      "rows": [
+        {
+          "name": "Wi-Fi Router / Internet Modem",
+          "watts": 6,
+          "quantity": 0,
+          "hours": 24
+        },
+        {
+          "name": "Desktop Computer",
+          "watts": 200,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "Laptop Computer",
+          "watts": 45,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "Monitor (22\" LCD)",
+          "watts": 150,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "Printer (While Printing)",
+          "watts": 40,
+          "quantity": 0,
+          "hours": 0.05
+        }
+      ]
+    },
+    {
+      "name": "Kitchen",
+      "rows": [
+        {
+          "name": "Refrigerator (22 cu. ft. - Not Energy Star Compliant)",
+          "watts": 69,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "Refrigerator (22 cu. ft. - New, Energy Star Compliant)",
+          "watts": 57,
+          "quantity": 0,
+          "hours": 8
+        },
+        {
+          "name": "Microwave",
+          "watts": 1100,
+          "quantity": 0,
+          "hours": 0.25
+        },
+        {
+          "name": "Dishwasher",
+          "watts": 1800,
+          "quantity": 0,
+          "hours": 2
+        },
+        {
+          "name": "Garbage Disposal",
+          "watts": 450,
+          "quantity": 0,
+          "hours": 0.1
+        },
+        {
+          "name": "Toaster Oven",
+          "watts": 1250,
+          "quantity": 0,
+          "hours": 0.5
+        },
+        {
+          "name": "Hot Plate",
+          "watts": 1200,
+          "quantity": 0,
+          "hours": 2
+        }
+      ]
+    },
+    {
+      "name": "Other Miscellaneous Items",
+      "rows": [
+        {
+          "name": "Custom load 1",
+          "watts": null,
+          "quantity": 0,
+          "hours": 0,
+          "custom": true
+        },
+        {
+          "name": "Custom load 2",
+          "watts": null,
+          "quantity": 0,
+          "hours": 0,
+          "custom": true
+        }
+      ]
+    }
+  ]
+}
