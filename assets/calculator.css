@@ -62,7 +62,7 @@
 .um-load-calc .umlc-status:empty { margin: 0; }
 @container (min-width: 760px) {
     .um-load-calc .umlc-header { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 1.5rem; }
-    .um-load-calc .umlc-header .umlc-logo { inline-size: min(600px, 100%); margin: 0; }
+    .um-load-calc .umlc-header .umlc-logo { inline-size: min(480px, 80%); margin: 0; }
     .um-load-calc .umlc-header-copy:only-child { grid-column: 1 / -1; }
     .um-load-calc .umlc-header-copy p { margin-block-end: 0; }
 }
