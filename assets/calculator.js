@@ -3,6 +3,10 @@
 
     const format = new Intl.NumberFormat('en-US', { maximumSignificantDigits: 10 });
     const display = (value) => format.format(value);
+    const currentFormat = new Intl.NumberFormat('en-US', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+    });
 
     function decimalParts(number) {
         const [coefficient, exponent = '0'] = String(number).split('e');
@@ -137,7 +141,8 @@
             resultSection.querySelector('[data-result=batteries]').textContent = result.batteries.toLocaleString('en-US');
             resultSection.querySelector('[data-result=watts]').textContent = display(result.watts) + ' W';
             current.forEach((output, index) => {
-                output.textContent = result.current[index] === null ? '–' : display(result.current[index]) + ' A';
+                const amps = result.current[index];
+                output.textContent = amps === null ? '–' : currentFormat.format(amps) + ' Amps';
             });
             resultSection.hidden = false;
             contact.hidden = false;
