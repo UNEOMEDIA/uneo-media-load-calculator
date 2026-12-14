@@ -2,7 +2,7 @@
 /**
  * Plugin Name: UNEO MEDIA Load Calculator
  * Description: Embeds the SimpliPhi battery-load calculator with a shortcode.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: UNEO MEDIA
@@ -16,7 +16,7 @@ if (! defined('ABSPATH')) {
 
 const TAG = 'uneo_media_load_calculator';
 const ASSET = 'uneo-media-load-calculator';
-const VERSION = '1.0.1';
+const VERSION = '1.0.2';
 
 function enqueue_assets(): void {
     $url = plugin_dir_url(__FILE__) . 'assets/';

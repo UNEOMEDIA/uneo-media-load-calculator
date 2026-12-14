@@ -6,6 +6,9 @@
     --umlc-muted: #5c5363;
     box-sizing: border-box;
     container-type: inline-size;
+    inline-size: 100%;
+    max-inline-size: 1280px;
+    margin-inline: auto;
     border: 1px solid var(--umlc-line);
     border-radius: 14px;
     padding: clamp(16px, 4vw, 42px);
@@ -55,6 +58,14 @@
 .um-load-calc .umlc-note { font-size: .9rem; color: var(--umlc-muted); }
 .um-load-calc .umlc-error { color: #a02727; font-weight: 700; }
 .um-load-calc .umlc-status:empty { margin: 0; }
+@media (min-width: 768px) {
+    @container (width > 570px) {
+        .um-load-calc .umlc-grid { grid-template-columns: minmax(0, 2.8fr) repeat(3, minmax(0, 1fr)) minmax(0, .9fr); }
+        .um-load-calc .umlc-row { padding-block: .2rem; }
+        .um-load-calc fieldset.umlc-group { margin-block-end: 1rem; }
+        .um-load-calc .umlc-row input[type=number] { min-block-size: 33px; padding-block: .1875rem; }
+    }
+}
 @container (max-width: 570px) {
     .um-load-calc .umlc-columns { display: none; }
     .um-load-calc .umlc-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem .55rem; padding: .75rem 0; }

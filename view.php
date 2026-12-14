@@ -3,7 +3,7 @@ if (! defined('ABSPATH')) {
     exit;
 }
 ?>
-<section class="um-load-calc" data-um-load-calc
+<section class="um-load-calc alignwide" data-um-load-calc
     data-capacity="<?php echo esc_attr($model['capacityWh']); ?>"
     data-voltages="<?php echo esc_attr(implode(',', $model['voltages'])); ?>"
     aria-labelledby="<?php echo esc_attr($id . 'title'); ?>">
